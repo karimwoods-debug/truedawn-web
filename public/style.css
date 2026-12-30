@@ -80,4 +80,4 @@ footer img{width:150px}footer p{margin:0}
 }
 @media(max-width:480px){header{flex-wrap:wrap;gap:0 16px;padding-top:6px}header a{padding:8px 0}nav{width:100%;justify-content:space-between}ul{grid-template-columns:minmax(0,1fr)}html{scroll-padding-top:96px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.sun{animation:none}}
-.tag{font-size:22px;line-height:1.35;margin:14px 0 0}.tag small{font-size:14px;border:1px solid;border-radius:3px;padding:1px 7px;white-space:nowrap}
+.tag{font-size:22px;line-height:1.35;margin:14px 0 0}
