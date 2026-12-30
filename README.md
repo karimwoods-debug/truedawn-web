@@ -6,6 +6,7 @@ The website of True Dawn Interactive. Plain HTML and CSS, no build step. `public
 Everything is in `public/index.html`; look for the comments.
 - **Social media and contact:** add `href="..."` to a link and "Coming soon" disappears.
 - **A game's Play button:** add `href="..."` and "In development" becomes a button.
+- **Draft tagline:** Setan Pun Takut's tagline is labelled "Draft" until an ustadz approves it. Then delete its `<small>Draft</small>`; if it is not approved, delete the whole line.
 - **Founder photo:** put it in `public/img/` and swap the `KJ` circle as the comment shows.
 
 To see it locally: `python3 -m http.server -d public`, then open http://localhost:8000.
